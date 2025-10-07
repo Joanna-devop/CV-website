@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CV – Joanna Masiewicz</title>
+  <link rel="icon" type="image/x-icon" href="images/joanna-avatar2.jpg" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body class="grid-bg">
+  <div class="main-container">
+    <!-- left rail nav - ties the whole site together visually -->
+    <aside class="nav-menu">
+        <nav>
+            <a class="nav-btn" href="#aboutme"><span class="dot"></span>About Me</a>
+            <a class="nav-btn" href="#education"><span class="dot"></span>Education</a>
+            <a class="nav-btn" href="#skills"><span class="dot"></span>Skills</a>
+            <a class="nav-btn" href="#portfolio"><span class="dot"></span>Portfolio</a>
+            <a class="nav-btn" href="#contact"><span class="dot"></span>Contact</a>
+        </nav>
+
+        <form id="quick-contact" class="contact-card" autocomplete="on">
+            <h3 class="contact-title">Quick contact</h3>
+
+            <label class="sr-only" for="qc-name">Your name</label>
+            <input id="qc-name" name="name" type="text" placeholder="Your name" required>
+
+            <label class="sr-only" for="qc-email">Your email</label>
+            <input id="qc-email" name="email" type="email" placeholder="Email" required>
+
+            <label class="sr-only" for="qc-msg">Message</label>
+            <textarea id="qc-msg" name="message" rows="4" placeholder="Message…" required></textarea>
+
+            <button type="submit" class="btn submit">Send</button>
+            <p class="muted" style="margin:8px 0 0;">or email
+            <a href="mailto:joanna.webdeveloper@gmail.com">joanna.webdeveloper@gmail.com</a>
+            </p>
+        </form>
+
+    </aside>
+
+    <!-- main content - each section is a panel, cohesive visuals -->
+    <main>
+      <!-- about me / hero -->
+      <section id="aboutme" class="panel reveal">
+        <div class="hero">
+          <div class="hud" aria-hidden="true">
+            <div class="ring"></div>
+            <div class="ring2"></div>
+            <div class="ring3"></div>
+            <div class="avatar"></div>
+          </div>
+          <div>
+            <h2>Hello, I am Joanna</h2>
+            <p class="muted">I’m a <strong>Computer Science</strong> student focused on <strong>full-stack web</strong> and <strong>game development</strong>. Before uni I built real websites with <strong>HTML, CSS, JavaScript and Bootstrap</strong>, so my front end is solid. At uni I delivered a small game in <strong>Processing</strong> and a <strong>Java</strong> sales app; now I’m going deeper into full-stack fundamentals. Years in film prosthetics trained my eye for detail, tidy workflows and steady delivery under pressure. Daily tools: <strong>Java, Processing, Git/GitHub, Bootstrap, Photoshop</strong>.</p>
+            <div class="meta" style="margin-top:12px">
+              <span class="chip">HTML • CSS • JavaScript</span>
+              <span class="chip">Bootstrap</span>
+              <span class="chip">Java • Processing</span>
+              <span class="chip">Responsive UI • Accessibility</span>
+              <span class="chip">Git • GitHub • VS Code</span>
+              <span class="chip">Adobe Photoshop</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- education -->
+      <section id="education" class="panel reveal">
+        <h2>Education & Certifications</h2>
+        <div class="timeline">
+          <div class="t-item"><h3>BSc Computer Science - Aston University - 2025–2029 (expected)</h3></div>
+          <div class="t-item"><h3>Microsoft Full‑Stack Web Development - Professional Certificate - Coursera 2025</h3><p class="muted">Front-end and back-end development, databases, APIs, DevOps practices, and deployment tools.</p></div>
+          <div class="t-item"><h3>HTML, CSS & JavaScript Web Publishing - uCertify 2025</h3><p class="muted">Core web development skills, including semantic HTML, CSS, responsive design, and JavaScript. Includes hands-on projects and interactive labs.</p></div>
+          <div class="t-item"><h3>Higher Education Certificate in Professional Make-Up Design - University of West London / Delamar Academy of Hair & Makeup, London (2016–2017)</h3><p class="muted">Intensive one-year training in prosthetics, SFX, hair, and makeup for film, television, and theatre. Developed advanced skills in character design, creative problem-solving, and visual storytelling in high-pressure production environments.</p></div>
+          <div class="t-item"><h3>MA Film, TV & Screen Media - Birkbeck, University of London (2014–2016)</h3><p class="muted">Gained a strong foundation in media theory, visual storytelling, and digital tools for film and TV production. Work Placement (2015): Film & Video Editing Intern at The Derek Jarman Lab, London – Assisted with editing and collaborated on academic and creative projects using Final Cut Pro.</p></div>
+          <div class="t-item"><h3>BA English Studies - SWPS University of Social Sciences and Humanities, Poland (2011–2014)</h3><p class="muted">Graduated with a specialization in Teaching and Translation. Developed strong analytical, linguistic, and communication skills.</p></div>
+        </div>
+      </section>
+
+      <!-- skills gauges -->
+      <section id="skills" class="panel reveal">
+        <h2>Skills</h2>
+        <div class="skills">
+          <div class="gauge" style="--p:90%"><div class="ring"></div><b>HTML</b><span class="muted">Advanced</span></div>
+          <div class="gauge" style="--p:85%"><div class="ring"></div><b>CSS</b><span class="muted">Advanced</span></div>
+          <div class="gauge" style="--p:62%"><div class="ring"></div><b>JavaScript</b><span class="muted">Intermediate</span></div>
+          <div class="gauge" style="--p:60%"><div class="ring"></div><b>Bootstrap</b><span class="muted">Intermediate</span></div>
+          <div class="gauge" style="--p:65%"><div class="ring"></div><b>Processing</b><span class="muted">Intermediate</span></div>
+          <div class="gauge" style="--p:50%"><div class="ring"></div><b>Java</b><span class="muted">Intermediate</span></div>
+          <div class="gauge" style="--p:90%"><div class="ring"></div><b>Responsive Design</b><span class="muted">Intermediate</span></div>
+          <div class="gauge" style="--p:70%"><div class="ring"></div><b>Git/GitHub</b><span class="muted">Intermediate</span></div>
+          <div class="gauge" style="--p:85%"><div class="ring"></div><b>VS Code/Eclipse</b><span class="muted">Advanced</span></div>
+          <div class="gauge" style="--p:70%"><div class="ring"></div><b>Adobe Photoshop</b><span class="muted">Intermediate</span></div>
+        </div>        
+        <div class="tagrow">
+          <span class="tag">Polish (Native)</span>
+          <span class="tag">English (Fluent)</span>
+          <span class="tag">Spanish (B1)</span>
+          <span class="tag">German (A2)</span>
+        </div>
+      </section>
+
+      <!-- portfolio -->
+      <section id="portfolio" class="panel reveal">
+        <h2>Portfolio</h2>
+        <div class="portfolio">
+            <article class="card"><div class="glow"></div>
+              <h3><a href="https://joanna-devop.github.io/blogr-page/" target="_blank" rel="noopener noreferrer">Blogr Landing Page</a></h3>
+              <p class="muted">Purpose:	A modern, multi-section product landing page for a fictional publishing platform. It serves as a static showcase of the platform's features, infrastructure, and tools, demonstrating proficiency in complex marketing page layout and design. <br><br>
+                What I Used: HTML (Semantic structure), CSS (Responsive design using techniques like Flexbox and Grid), and JavaScript to handle the complex, multi-level dropdown navigation and the mobile hamburger menu toggle.</p>
+              <div class="tagrow"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span><span class="tag">Git/GitHub</span></div>
+            </article>
+
+            <article class="card"><div class="glow"></div>
+              <h3><a href="https://joanna-devop.github.io/ecommerce-product-page/" target="_blank" rel="noopener noreferrer">E‑commerce Product Page</a></h3>
+              <p class="muted">Purpose:	A fully functional simulation of an e-commerce product detail page. It demonstrates a range of interactive features critical for an online store, including a multi-image gallery, a quantity selector, and simulated "Add to Cart" logic. <br><br>
+                What I Used:	HTML (Product structure, metadata), CSS (Complex layout, including navigation, pricing, and button styling), and JavaScript to handle multiple features: implementing the image gallery/lightbox functionality, managing the counter for product quantity, and simulating the logic for adding items to a dynamic cart/mini-cart.</p>
+              <div class="tagrow"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span><span class="tag">ARIA</span><span class="tag">Bootstrap</span><span class="tag">Git/GitHub</span></div>
+            </article>
+
+            <article class="card"><div class="glow"></div>
+              <h3><a href="https://joanna-devop.github.io/faqs-page/" target="_blank" rel="noopener noreferrer">FAQs Page</a></h3>
+              <p class="muted">Purpose	A focused challenge primarily designed to demonstrate the creation of an interactive accordion component. This showcases the ability to manage state and apply dynamic styling based on user interaction to show/hide content. <br><br>
+                What I Used:	HTML (Basic document structure), CSS (Card layout and styling), and JavaScript to implement the core interactivity: toggling the visibility of the answer content and rotating/switching the icon (plus/minus) when a question is clicked.</p>
+              <div class="tagrow"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span><span class="tag">Git/GitHub</span></div>
+            </article>
+
+            <article class="card"><div class="glow"></div>
+              <h3><a href="https://joanna-devop.github.io/recipe-page/" target="_blank" rel="noopener noreferrer">Recipe Page</a></h3>
+              <p class="muted">Purpose:	A clean, static content page focused on structure and readability, presenting a simple recipe. The project emphasizes mastery of semantic HTML elements (like lists and tables) and attention to detail in visual design and typography. <br><br>
+                What I Used:	HTML (Semantic structuring of headings, lists, and the nutrition table), and CSS (Applying custom fonts, colors, and layouts to achieve a specific, high-fidelity design from the provided assets).</p>
+              <div class="tagrow"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Git/GitHub</span></div>
+            </article>
+
+            <article class="card"><div class="glow"></div>
+              <h3><a href="https://github.com/Joanna-devop/Processing-Game--Gubble-Gobble.git" target="_blank" rel="noopener noreferrer">Processing Game: Gubble Gobble</a></h3>
+              <p class="muted">Purpose: A small 2D game developed using the Processing language (built on Java). This project showcases foundational skills in game loop design, event handling, and object-oriented programming (OOP) by managing game entities, scoring, and simple physics/collision. It demonstrates creative problem-solving within a visual programming environment.</p>
+              <div class="tagrow">
+                <span class="tag">Processing</span>
+                <span class="tag">Java</span>
+                <span class="tag">OOP</span>
+                <span class="tag">GitHub</span>
+                <a href="https://github.com/Joanna-devop/Processing-Game--Gubble-Gobble.git" target="_blank" class="tag">View Code</a>
+              </div>
+            </article>
+
+            <article class="card"><div class="glow"></div>
+              <h3><a href="https://github.com/Joanna-devop/Java-Sales-Application.git" target="_blank" rel="noopener noreferrer">Java Sales Management Application</a></h3>
+              <p class="muted">Purpose: A console-based application designed to manage sales records, customer data, and product inventory. This project focuses on core Java fundamentals including advanced data structures (e.g., Arrays, HashMaps), effective use of OOP principles (Inheritance, Polymorphism), and implementing business logic for data manipulation and reporting.</p>
+              <div class="tagrow">
+                <span class="tag">Java</span>
+                <span class="tag">OOP</span>
+                <span class="tag">Data Structures</span>
+                <span class="tag">Business Logic</span>
+                <a href="https://github.com/Joanna-devop/Java-Sales-Application.git" target="_blank" class="tag">View Code</a>
+              </div>
+            </article>
+          </div>
+      </section>
+
+    </main>
+  </div>
+  <script src="script.js" defer></script>
+</body>
+</html>
