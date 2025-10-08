@@ -116,10 +116,11 @@ a { color:#0076b5; }
     width:100%;
     padding:8px;
     flex: 1 1 auto;
+    margin-bottom: 24px;  /* space for the quick contact form */
 }
 
 .quick-contact{
-  margin-top:auto;                 /* pushes it to the bottom of the rail */
+  margin-top:0;                 /* pushes it to the bottom of the rail */
   width:100%;
   border:1px solid rgba(40,230,255,.18);
   border-radius: var(--radius, 18px);
@@ -129,7 +130,13 @@ a { color:#0076b5; }
   position: sticky; bottom:12px;   /* always hugs the bottom of the sticky rail */
 }
 
-.contact-title,
+.contact-title {
+    font-size:22px; letter-spacing:.6px;
+    margin:0 0 12px; 
+    color:var(--cyan,#28e6ff); 
+    text-shadow:0 0 10px rgba(40,230,255,.35);
+}
+
 .quick-contact { 
   margin:0 0 8px; 
   color:var(--cyan,#28e6ff); 
@@ -256,7 +263,7 @@ h2 {
   height:185px;
   border-radius:50%;
   border:2px solid rgba(40,230,255,.3);
-  background: url('images/joanna-avatar2.jpg') center 42% / cover no-repeat;
+  background: url('Images/joanna-avatar2.jpg') center 42% / cover no-repeat;
   /* tweak the 42% to move your face up/down; 50% 50% centers */
 }
 
