@@ -11,7 +11,7 @@
   --blue:#73b8ff;        /* soft blue */
   --ink:#e8f7ff;         /* text */
   --muted:#8aa1b5;       /* secondary */
-  --accent:#4affc3;      /* secondary accent */
+  --accent:#4affff;      /* secondary accent */
   --ring: 280px;         /* hero ring size */
   --radius:18px;
 }
@@ -255,7 +255,46 @@ h2 {
     height:var(--ring);
     position:relative;
     display:grid;
-    place-items:center
+    place-items:center;
+    cursor:pointer;
+}
+
+.hud-text-overlay {
+    position: absolute;
+    /* Centers the text perfectly over the avatar */
+    inset: 44px; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    /* Styling the text to look like a console/data stream */
+    font-family: monospace;
+    font-size: 18px;
+    line-height: 1.4;
+    font-weight: 600;
+    color: var(--accent); /* Using your secondary accent color */
+    text-shadow: 0 0 8px var(--accent);
+    
+    /* Default Hidden State */
+    opacity: 0;
+    /*transition: opacity 0.3s ease-in-out;
+    pointer-events: none; /* Allows clicks to pass through when hidden */
+    z-index: 50; /* Ensure it is visible above the avatar */
+    pointer-events: none;
+    z-index: 50;
+}
+
+.hud.text-active .avatar {
+    opacity: 0; /* Fade out the avatar */
+}
+
+.hud.text-active .hud-text-overlay {
+    background-color: rgba(13, 22, 44, 0.4); 
+    border-radius: 50%; /* Match the avatar shape */
+    opacity: 1; 
+    pointer-events: all;
 }
 
 .hero .avatar{
@@ -264,31 +303,41 @@ h2 {
   border-radius:50%;
   border:2px solid rgba(40,230,255,.3);
   background: url('Images/joanna-avatar2.jpg') center 42% / cover no-repeat;
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
   /* tweak the 42% to move your face up/down; 50% 50% centers */
+}
+
+.hud:hover .avatar {
+    /* Subtle scale up to indicate focus/interaction */
+    transform: scale(1.03); 
+    /* The Glimmer: A glowing cyan shadow, perfect for the cyber theme */
+    box-shadow: 0 0 16px var(--cyan), 
+                0 0 4px var(--cyan) inset;
 }
 
 .ring, .ring2, .ring3 {
     position:absolute;
     border-radius:50%;
     inset:6px;
-    border:1px solid rgba(40,230,255,.4)
+    border:1px solid rgba(40,230,255,.6);
+    box-shadow: 0 0 10px rgba(40, 230, 255, 0.2); 
 }
 
 .ring {
     inset:-4px;
-    animation:spin 28s linear infinite
+    animation:spin 10s linear infinite
 }
 
 .ring2 {
     inset:18px;
     border-style:dashed;
-    animation:spinRev 20s linear infinite
+    animation:spinRev 8s linear infinite
 }
 
 .ring3 {
     inset:44px;
     border-style:dotted;
-    opacity:.7;
+    opacity:0.85;
     animation:spin 14s linear infinite
 }
 
@@ -369,6 +418,7 @@ h2 {
     grid-template-columns:repeat(auto-fit, 190px);;
     gap:12px;
     justify-content:start;
+    margin-bottom: 24px;
 }
 
 .gauge {
