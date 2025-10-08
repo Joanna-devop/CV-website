@@ -5,14 +5,15 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>CV – Joanna Masiewicz</title>
-  <link rel="icon" type="image/x-icon" href="images/joanna-avatar2.jpg" />
+  <link rel="icon" type="image/x-icon" href="Images/joanna-avatar2.jpg" />
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
   <link rel="stylesheet" href="styles.css" />
 </head>
 
 <body class="grid-bg">
   <div class="main-container">
-    <!-- left rail nav - ties the whole site together visually -->
+
+    <!-- Navigation Menu & Quick Contact -->
     <aside class="nav-menu">
         <nav>
             <a class="nav-btn" href="#aboutme"><span class="dot"></span>About Me</a>
@@ -22,8 +23,8 @@
             <a class="nav-btn" href="#contact"><span class="dot"></span>Contact</a>
         </nav>
 
-        <form id="quick-contact" class="quick-contact" autocomplete="on" action="mailto:joanna.webdeveloper@gmail.com" method="post" enctype="text/plain">
-            <h2 class="contact-title">Quick contact</h2>
+        <form id="quick-contact" class="quick-contact hide-on-mobile" autocomplete="on" action="mailto:joanna.webdeveloper@gmail.com" method="post" enctype="text/plain">
+            <h3 class="contact-title">Quick contact</h3>
 
             <label class="sr-only" for="qc-name">Your name</label>
             <input id="qc-name" name="name" type="text" placeholder="Your name" required>
@@ -35,13 +36,17 @@
             <textarea id="qc-msg" name="message" rows="12" placeholder="Message…" required></textarea>
 
             <button type="submit" class="qc-send">Send</button>
+
         </form>
 
     </aside>
 
-    <!-- main content - each section is a panel, cohesive visuals -->
+    <!-- Main Content - each section is a panel -->
     <main>
-      <!-- about me / hero -->
+
+      <!-- ABOUT ME -->
+
+      <!-- Avatar -->
       <section id="aboutme" class="panel reveal">
         <div class="hero">
           <div class="hud" aria-hidden="true">
@@ -50,14 +55,14 @@
             <div class="ring3"></div>
             <div class="avatar"></div>
             <div class="hud-text-overlay" aria-hidden="true">
-              <div id="typing-text-container">
-              </div>
-                
+              <div id="typing-text-container"></div>
             </div>
           </div>
+
+          <!-- About Me Text -->
           <div>
             <h2>Hello, I am Joanna</h2>
-            <p class="muted">I’m a <strong>Computer Science</strong> student focused on <strong>full-stack web</strong> and <strong>game development</strong>. Before uni I built real websites with <strong>HTML, CSS, JavaScript and Bootstrap</strong>, so my front end is solid. At uni I delivered a small game in <strong>Processing</strong> and a <strong>Java</strong> sales app; now I’m going deeper into full-stack fundamentals. Years in film prosthetics trained my eye for detail, tidy workflows and steady delivery under pressure. Daily tools: <strong>Java, Processing, Git/GitHub, Bootstrap, Photoshop</strong>.</p>
+            <p class="muted">I’m a <strong>Computer Science</strong> student, based in Berkshire, UK, focused on <strong>full-stack web</strong> and <strong>game development</strong>. Before uni I built real websites with <strong>HTML, CSS, JavaScript and Bootstrap</strong>, so my front end is solid. At uni I delivered a small game in <strong>Processing</strong> and a <strong>Java</strong> sales app; now I’m going deeper into full-stack fundamentals. Years in film prosthetics trained my eye for detail, tidy workflows and steady delivery under pressure. Daily tools: <strong>Java, Processing, Git/GitHub, Bootstrap, Photoshop</strong>.</p>
             <div class="meta" style="margin-top:12px">
               <span class="chip">HTML • CSS • JavaScript</span>
               <span class="chip">Bootstrap</span>
@@ -70,7 +75,7 @@
         </div>
       </section>
 
-      <!-- education -->
+      <!-- EDUCATION -->
       <section id="education" class="panel reveal">
         <h2>Education & Certifications</h2>
         <div class="timeline">
@@ -83,7 +88,7 @@
         </div>
       </section>
 
-      <!-- skills gauges -->
+      <!-- SKILLS -->
       <section id="skills" class="panel reveal">
         <h2>Skills</h2>
         <div class="skills">
@@ -106,7 +111,7 @@
         </div>
       </section>
 
-      <!-- portfolio -->
+      <!-- PORTFOLIO -->
       <section id="portfolio" class="panel reveal">
         <h2>Portfolio</h2>
         <div class="portfolio">
@@ -160,6 +165,45 @@
               </div>
             </article>
           </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" class="panel reveal">
+        <div class="content-header">
+          <h2 class="section-title">Contact</h2>
+          <span class="muted">Where you can find me.</span>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <p>I am based in Berkshire, UK. I am open to discussing both remote and local opportunities for internships and post-graduation roles.</p>
+            <p>You can use the Quick Contact form on the left rail for immediate inquiries, or reach out via the following channels:</p>
+                
+            <div class="links">
+              <p>
+              <a href="mailto:joanna.webdeveloper@gmail.com" target="_blank" class="chip">Email me</a> 
+              <a href="https://www.linkedin.com/in/joanna-masiewicz-202430359/" target="_blank" class="chip">LinkedIn</a> 
+              <a href="https://github.com/Joanna-devop" target="_blank" class="chip">GitHub</a>
+              </p>
+            </div>
+          </div>
+
+          <!-- MAP CONTAINER -->
+          <div class="map-container">
+            <p class="map-label muted">Berkshire, UK</p>
+            <p class="muted small">This pin indicates my current base of operations.</p>
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d159754.78201267866!2d-1.5790518776629987!3d51.46824982638842!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x48762a4a754b2a8f%3A0x6b772c9a96e0017e!2sBerkshire%2C%20UK!5e0!3m2!1sen!2suk!4v1678873000000!5m2!1sen!2suk"
+              width="100%" 
+              height="300" 
+              style="border:0;" 
+              allowfullscreen="" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Map of Berkshire, UK"
+              ></iframe>
+          </div>
+        </div>
       </section>
 
     </main>

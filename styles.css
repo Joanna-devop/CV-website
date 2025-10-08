@@ -528,31 +528,140 @@ h2 {
 
 /* contact */
 
-.contact {
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:18px
+/* 1. STYLING CONTACT INFO TEXT */
+.contact-info {
+    display: flex; /* Use flex to organize content vertically */
+    flex-direction: column;
+    gap: 15px; /* Adds space between paragraphs and link groups */
+    padding: 10px 0;
 }
 
-@media (max-width:900px) {
-    .contact {
-        grid-template-columns:1fr
+/* Ensure margins on the paragraphs are reset for controlled spacing */
+.contact-info p {
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* 2. STYLING FOR KEY CONTACT CHIPS */
+/* This targets the <strong> tags for Email/GitHub/LinkedIn to make them stand out */
+.contact-info p strong {
+    color: var(--cyan); /* Makes the labels bright and visible */
+    display: inline-block;
+    min-width: 80px; /* Aligns the link text if labels vary in length */
+}
+
+/* 3. STYLE THE CHIP LINKS */
+/* This ensures the individual link chips stand out clearly */
+.contact-info .links a.chip {
+    /* Inherit the nice chip styles from your portfolio section */
+    font-size: 14px;
+    padding: 8px 12px;
+    margin-right: 8px; 
+    text-decoration: none; /* Remove underline */
+    
+    /* Enhance hover for better feedback */
+    transition: background 0.2s ease;
+}
+
+.contact-info .links a.chip:hover {
+    filter: brightness(1.2); /* Brighter glow on hover */
+    box-shadow: 0 0 10px rgba(40, 230, 255, 0.3);
+}
+
+.contact-info p:nth-child(2) {
+    /* Target the second paragraph if it's the one before the links */
+    margin-bottom: 15px;
+}
+
+.contact-info .links {
+    margin-top: 15px; 
+    /* This creates space above the chips, separating them from the text above */
+}
+
+/* 4. Improve Map Label */
+.map-container .map-label {
+    /* Make the title slightly larger and bolder */
+    font-size: 1.2rem;
+    font-weight: 800;
+    margin-bottom: 5px;
+}
+
+/* Contact Section Layout */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr;  
+    gap: 30px; /* Vertical gap for mobile/single column view */
+    padding-top: 15px;
+    align-items: start;
+}
+
+@media (min-width: 768px) {
+    .contact-grid {
+        grid-template-columns: 1fr 2fr; 
+        column-gap: 50px; 
+        align-items: start; 
     }
 }
 
-.contact .panel {
-    margin:0
+#contact h2 {
+    /* Use a larger margin-bottom to separate the title from the text content */
+    margin-bottom: 24px;
 }
 
-/* micro interactions for entering view */
-
-.reveal {
-    opacity:0;
-    transform:translateY(8px);
-    transition:opacity .4s ease, transform .4s ease
+/* Hide bulky elements on small screens */
+@media (max-width: 980px) {
+    .hide-on-mobile {
+        display: none !important;
+    }
 }
 
-.reveal.show {
-    opacity:1;
-    transform:none
+@media (max-width: 980px){
+    /* Fixes the main content flow */
+    .main-container{
+        grid-template-columns:1fr;
+        gap: 20px; /* Reduced gap for mobile density */
+        padding-top: 10px;
+    }
+    
+    /* FIX THE STICKY NAV RAIL */
+    .nav-menu {
+        position: static; /* Makes it scroll with the content (no stickiness) */
+        top: 0; 
+        max-height: none; 
+        overflow: visible; 
+        width: 100%;
+        padding: 10px; /* Smaller padding */
+        
+        /* Remove transparent glass/shadow effects that cause overlap ghosting */
+        border: none; 
+        background: var(--bg); /* Solid background to prevent content overlap issues */
+        backdrop-filter: none;
+        box-shadow: none;
+        
+        /* Make navigation links display horizontally (optional, but compact) */
+        flex-direction: row; 
+        justify-content: space-around;
+        align-items: center;
+        flex-wrap: wrap; /* Allow navigation items to wrap if screen is very small */
+    }
+
+    .nav-menu nav {
+        display: flex; /* Change nav layout to flow horizontally */
+        gap: 5px; 
+        padding: 0;
+        margin-bottom: 0;
+        flex-grow: 1;
+        justify-content: center;
+    }
+    
+    .nav-menu .nav-btn {
+        padding: 8px 10px;
+        font-size: 14px;
+        flex-grow: 1; /* Allow links to distribute space evenly */
+        text-align: center;
+    }
+    
+    .nav-menu .dot {
+        display: none; /* Hide dots for a cleaner, more compact look */
+    }
 }
