@@ -38,6 +38,8 @@ h3 { color:#e8f7ff; text-shadow:none; }
 
 p, li { color:#e8f7ff; }
 
+a { color:#0076b5; }
+
 .muted { color:#8aa1b5; }
 .muted strong { color:#b9e0e6; } /* cyan emphasis inside muted blocks */
 
@@ -127,7 +129,8 @@ p, li { color:#e8f7ff; }
   position: sticky; bottom:12px;   /* always hugs the bottom of the sticky rail */
 }
 
-.qc-title{ 
+.contact-title,
+.quick-contact { 
   margin:0 0 8px; 
   color:var(--cyan,#28e6ff); 
   text-shadow:0 0 10px rgba(40,230,255,.35);
@@ -141,7 +144,7 @@ p, li { color:#e8f7ff; }
   padding:10px 12px;
   border-radius:12px;
   border:1px solid rgba(40,230,255,.25);
-  background: rgba(15,25,46,.75);
+  background:linear-gradient(180deg,rgba(0, 221, 255, 0.123),rgba(13,22,44,.25));
   color: var(--ink,#e8f7ff);
   outline:none;
   font:inherit;
@@ -416,10 +419,11 @@ h2 {
 .card {
     position:relative;
     overflow:hidden;
+    cursor:pointer;
     border:1px solid rgba(40,230,255,.16);
     border-radius:14px;
-    background:linear-gradient(180deg,rgba(20,32,60,.4),rgba(13,22,44,.25));
-    transition:transform .18s ease, border-color .18s ease
+    background:linear-gradient(180deg,rgba(0, 221, 255, 0.067),rgba(13,22,44,.25));
+    transition:transform .18s ease, border-color .18s ease;
 }
 
 .card:hover {

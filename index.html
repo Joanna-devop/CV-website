@@ -22,7 +22,7 @@
             <a class="nav-btn" href="#contact"><span class="dot"></span>Contact</a>
         </nav>
 
-        <form id="quick-contact" class="contact-card" autocomplete="on">
+        <form id="quick-contact" class="quick-contact" autocomplete="on" action="mailto:joanna.webdeveloper@gmail.com" method="post" enctype="text/plain">
             <h3 class="contact-title">Quick contact</h3>
 
             <label class="sr-only" for="qc-name">Your name</label>
@@ -32,12 +32,9 @@
             <input id="qc-email" name="email" type="email" placeholder="Email" required>
 
             <label class="sr-only" for="qc-msg">Message</label>
-            <textarea id="qc-msg" name="message" rows="4" placeholder="Message…" required></textarea>
+            <textarea id="qc-msg" name="message" rows="12" placeholder="Message…" required></textarea>
 
-            <button type="submit" class="btn submit">Send</button>
-            <p class="muted" style="margin:8px 0 0;">or email
-            <a href="mailto:joanna.webdeveloper@gmail.com">joanna.webdeveloper@gmail.com</a>
-            </p>
+            <button type="submit" class="qc-send">Send</button>
         </form>
 
     </aside>
@@ -85,17 +82,17 @@
       <section id="skills" class="panel reveal">
         <h2>Skills</h2>
         <div class="skills">
-          <div class="gauge" style="--p:90%"><div class="ring"></div><b>HTML</b><span class="muted">Advanced</span></div>
-          <div class="gauge" style="--p:85%"><div class="ring"></div><b>CSS</b><span class="muted">Advanced</span></div>
-          <div class="gauge" style="--p:62%"><div class="ring"></div><b>JavaScript</b><span class="muted">Intermediate</span></div>
-          <div class="gauge" style="--p:60%"><div class="ring"></div><b>Bootstrap</b><span class="muted">Intermediate</span></div>
-          <div class="gauge" style="--p:65%"><div class="ring"></div><b>Processing</b><span class="muted">Intermediate</span></div>
-          <div class="gauge" style="--p:50%"><div class="ring"></div><b>Java</b><span class="muted">Intermediate</span></div>
-          <div class="gauge" style="--p:90%"><div class="ring"></div><b>Responsive Design</b><span class="muted">Intermediate</span></div>
-          <div class="gauge" style="--p:70%"><div class="ring"></div><b>Git/GitHub</b><span class="muted">Intermediate</span></div>
-          <div class="gauge" style="--p:85%"><div class="ring"></div><b>VS Code/Eclipse</b><span class="muted">Advanced</span></div>
-          <div class="gauge" style="--p:70%"><div class="ring"></div><b>Adobe Photoshop</b><span class="muted">Intermediate</span></div>
-        </div>        
+          <div class="gauge" style="--p:90%" aria-label="HTML skill level: 90 percent"><div class="ring"></div><b>HTML</b><span class="muted">Advanced</span></div>
+          <div class="gauge" style="--p:85%" aria-label="CSS skill level: 85 percent"><div class="ring"></div><b>CSS</b><span class="muted">Advanced</span></div>
+          <div class="gauge" style="--p:60%" aria-label="JavaScript skill level: 60 percent"><div class="ring"></div><b>JavaScript</b><span class="muted">Intermediate</span></div>
+          <div class="gauge" style="--p:60%" aria-label="Bootstrap skill level: 60 percent"><div class="ring"></div><b>Bootstrap</b><span class="muted">Intermediate</span></div>
+          <div class="gauge" style="--p:65%" aria-label="Processing skill level: 65 percent"><div class="ring"></div><b>Processing</b><span class="muted">Intermediate</span></div>
+          <div class="gauge" style="--p:50%" aria-label="Java skill level: 50 percent"><div class="ring"></div><b>Java</b><span class="muted">Intermediate</span></div>
+          <div class="gauge" style="--p:90%" aria-label="Responsive Design skill level: 90 percent"><div class="ring"></div><b>Responsive Design</b><span class="muted">Intermediate</span></div>
+          <div class="gauge" style="--p:80%" aria-label="Git/GitHub skill level: 80 percent"><div class="ring"></div><b>Git/GitHub</b><span class="muted">Intermediate</span></div>
+          <div class="gauge" style="--p:85%" aria-label="VS Code/Eclipse skill level: 85 percent"><div class="ring"></div><b>VS Code/Eclipse</b><span class="muted">Advanced</span></div>
+          <div class="gauge" style="--p:70%" aria-label="Adobe Photoshop skill level: 70 percent"><div class="ring"></div><b>Adobe Photoshop</b><span class="muted">Intermediate</span></div>
+        </div>
         <div class="tagrow">
           <span class="tag">Polish (Native)</span>
           <span class="tag">English (Fluent)</span>
@@ -109,54 +106,52 @@
         <h2>Portfolio</h2>
         <div class="portfolio">
             <article class="card"><div class="glow"></div>
-              <h3><a href="https://joanna-devop.github.io/blogr-page/" target="_blank" rel="noopener noreferrer">Blogr Landing Page</a></h3>
+              <h3><a href="https://joanna-devop.github.io/blogr-page/" target="_blank" rel="noopener noreferrer" class="stretched-link">Blogr Landing Page</a></h3>
               <p class="muted">Purpose:	A modern, multi-section product landing page for a fictional publishing platform. It serves as a static showcase of the platform's features, infrastructure, and tools, demonstrating proficiency in complex marketing page layout and design. <br><br>
                 What I Used: HTML (Semantic structure), CSS (Responsive design using techniques like Flexbox and Grid), and JavaScript to handle the complex, multi-level dropdown navigation and the mobile hamburger menu toggle.</p>
               <div class="tagrow"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span><span class="tag">Git/GitHub</span></div>
             </article>
 
             <article class="card"><div class="glow"></div>
-              <h3><a href="https://joanna-devop.github.io/ecommerce-product-page/" target="_blank" rel="noopener noreferrer">E‑commerce Product Page</a></h3>
+              <h3><a href="https://joanna-devop.github.io/ecommerce-product-page/" target="_blank" rel="noopener noreferrer" class="stretched-link">E‑commerce Product Page</a></h3>
               <p class="muted">Purpose:	A fully functional simulation of an e-commerce product detail page. It demonstrates a range of interactive features critical for an online store, including a multi-image gallery, a quantity selector, and simulated "Add to Cart" logic. <br><br>
                 What I Used:	HTML (Product structure, metadata), CSS (Complex layout, including navigation, pricing, and button styling), and JavaScript to handle multiple features: implementing the image gallery/lightbox functionality, managing the counter for product quantity, and simulating the logic for adding items to a dynamic cart/mini-cart.</p>
               <div class="tagrow"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span><span class="tag">ARIA</span><span class="tag">Bootstrap</span><span class="tag">Git/GitHub</span></div>
             </article>
 
             <article class="card"><div class="glow"></div>
-              <h3><a href="https://joanna-devop.github.io/faqs-page/" target="_blank" rel="noopener noreferrer">FAQs Page</a></h3>
+              <h3><a href="https://joanna-devop.github.io/faqs-page/" target="_blank" rel="noopener noreferrer" class="stretched-link">FAQs Page</a></h3>
               <p class="muted">Purpose	A focused challenge primarily designed to demonstrate the creation of an interactive accordion component. This showcases the ability to manage state and apply dynamic styling based on user interaction to show/hide content. <br><br>
                 What I Used:	HTML (Basic document structure), CSS (Card layout and styling), and JavaScript to implement the core interactivity: toggling the visibility of the answer content and rotating/switching the icon (plus/minus) when a question is clicked.</p>
               <div class="tagrow"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span><span class="tag">Git/GitHub</span></div>
             </article>
 
             <article class="card"><div class="glow"></div>
-              <h3><a href="https://joanna-devop.github.io/recipe-page/" target="_blank" rel="noopener noreferrer">Recipe Page</a></h3>
+              <h3><a href="https://joanna-devop.github.io/recipe-page/" target="_blank" rel="noopener noreferrer" class="stretched-link">Recipe Page</a></h3>
               <p class="muted">Purpose:	A clean, static content page focused on structure and readability, presenting a simple recipe. The project emphasizes mastery of semantic HTML elements (like lists and tables) and attention to detail in visual design and typography. <br><br>
                 What I Used:	HTML (Semantic structuring of headings, lists, and the nutrition table), and CSS (Applying custom fonts, colors, and layouts to achieve a specific, high-fidelity design from the provided assets).</p>
               <div class="tagrow"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Git/GitHub</span></div>
             </article>
 
             <article class="card"><div class="glow"></div>
-              <h3><a href="https://github.com/Joanna-devop/Processing-Game--Gubble-Gobble.git" target="_blank" rel="noopener noreferrer">Processing Game: Gubble Gobble</a></h3>
+              <h3><a href="https://github.com/Joanna-devop/Processing-Game--Gubble-Gobble.git" target="_blank" rel="noopener noreferrer" class="stretched-link">Processing Game: Gubble Gobble</a></h3>
               <p class="muted">Purpose: A small 2D game developed using the Processing language (built on Java). This project showcases foundational skills in game loop design, event handling, and object-oriented programming (OOP) by managing game entities, scoring, and simple physics/collision. It demonstrates creative problem-solving within a visual programming environment.</p>
               <div class="tagrow">
                 <span class="tag">Processing</span>
                 <span class="tag">Java</span>
                 <span class="tag">OOP</span>
                 <span class="tag">GitHub</span>
-                <a href="https://github.com/Joanna-devop/Processing-Game--Gubble-Gobble.git" target="_blank" class="tag">View Code</a>
               </div>
             </article>
 
             <article class="card"><div class="glow"></div>
-              <h3><a href="https://github.com/Joanna-devop/Java-Sales-Application.git" target="_blank" rel="noopener noreferrer">Java Sales Management Application</a></h3>
+              <h3><a href="https://github.com/Joanna-devop/Java-Sales-Application.git" target="_blank" rel="noopener noreferrer" class="stretched-link">Java Sales Management Application</a></h3>
               <p class="muted">Purpose: A console-based application designed to manage sales records, customer data, and product inventory. This project focuses on core Java fundamentals including advanced data structures (e.g., Arrays, HashMaps), effective use of OOP principles (Inheritance, Polymorphism), and implementing business logic for data manipulation and reporting.</p>
               <div class="tagrow">
                 <span class="tag">Java</span>
                 <span class="tag">OOP</span>
                 <span class="tag">Data Structures</span>
                 <span class="tag">Business Logic</span>
-                <a href="https://github.com/Joanna-devop/Java-Sales-Application.git" target="_blank" class="tag">View Code</a>
               </div>
             </article>
           </div>
