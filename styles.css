@@ -1,18 +1,15 @@
-
 :root{
   --bs-body-color: #e8f7ff;
   --bs-body-bg: #0a0f1d;
-  --bs-link-color: #28e6ff;
-  --bs-link-hover-color: #73b8ff;
 
-  --bg:#0a0f1d;          /* deep navy */
-  --panel:#0d1730;       /* glass panels */
-  --cyan:#28e6ff;        /* neon cyan */
-  --blue:#73b8ff;        /* soft blue */
-  --ink:#e8f7ff;         /* text */
-  --muted:#8aa1b5;       /* secondary */
-  --accent:#4affff;      /* secondary accent */
-  --ring: 280px;         /* hero ring size */
+  --bg:#0a0f1d;
+  --panel:#0d1730;
+  --cyan:#28e6ff;
+  --blue:#73b8ff;
+  --ink:#e8f7ff;
+  --muted:#8aa1b5;
+  --accent:#4affff;
+  --ring: 280px;
   --radius:18px;
 }
 
@@ -23,7 +20,8 @@ html, body {
     margin:0;
     color:var(--ink);
     background:radial-gradient(1200px 900px at 20% 20%,#0e1b38 0%,var(--bg) 55%);
-} 
+}
+
 body {
     font-family:Inter,ui-sans-serif,system-ui,Segoe UI,Roboto,Helvetica,Arial;
     color:#e8f7ff;
@@ -41,10 +39,7 @@ p, li { color:#e8f7ff; }
 a { color:#0076b5; }
 
 .muted { color:#8aa1b5; }
-.muted strong { color:#b9e0e6; } /* cyan emphasis inside muted blocks */
-
-
-/* subtle animated grid background for cohesion */
+.muted strong { color:#b9e0e6; }
 
 .grid-bg::before {
   content:"";position:fixed;
@@ -58,8 +53,6 @@ a { color:#0076b5; }
 }
 @keyframes pulse{50%{opacity:.24}}
 
-/* layout: left rail nav, content flow */
-
 .main-container {
     display:grid;
     grid-template-columns: 280px 1fr; 
@@ -69,7 +62,8 @@ a { color:#0076b5; }
 } 
 @media (max-width: 980px){.main-container{grid-template-columns:1fr}}
 
-/* left rail - matches site nav look */
+
+/* NAVIGATION MENU */
 
 .nav-menu {
     position:sticky;
@@ -87,27 +81,7 @@ a { color:#0076b5; }
     flex-direction:column;
     align-items:center;
     gap:18px;
-    padding:18px
-}
-
-.brand {
-    display:grid;
-    place-items:center;
-    width:100%;
-    padding:10px 0 4px;
-    border-bottom:1px dashed rgba(40,230,255,.18)
-}
-
-.brand h1 {
-    font-size:18px;
-    margin:10px 0 6px;
-    letter-spacing:.8px
-}
-
-.brand p {
-    margin:0;
-    color:var(--muted);
-    font-size:12px
+    padding:18px;
 }
 
 .nav-menu nav {
@@ -116,18 +90,22 @@ a { color:#0076b5; }
     width:100%;
     padding:8px;
     flex: 1 1 auto;
-    margin-bottom: 24px;  /* space for the quick contact form */
+    margin-bottom: 24px;
 }
 
 .quick-contact{
-  margin-top:0;                 /* pushes it to the bottom of the rail */
+  margin-top:0;
   width:100%;
   border:1px solid rgba(40,230,255,.18);
   border-radius: var(--radius, 18px);
   background: linear-gradient(180deg, rgba(16,27,54,.66), rgba(11,18,36,.5));
   box-shadow: 0 10px 40px rgba(0,0,0,.4), inset 0 0 60px rgba(40,230,255,.05);
   padding:12px;
-  position: sticky; bottom:12px;   /* always hugs the bottom of the sticky rail */
+  position: sticky; bottom:12px;
+  margin:0 0 8px; 
+  color:var(--cyan,#28e6ff); 
+  text-shadow:0 0 10px rgba(40,230,255,.35);
+  font-size:14px; letter-spacing:.6px;
 }
 
 .contact-title {
@@ -135,13 +113,6 @@ a { color:#0076b5; }
     margin:0 0 12px; 
     color:var(--cyan,#28e6ff); 
     text-shadow:0 0 10px rgba(40,230,255,.35);
-}
-
-.quick-contact { 
-  margin:0 0 8px; 
-  color:var(--cyan,#28e6ff); 
-  text-shadow:0 0 10px rgba(40,230,255,.35);
-  font-size:14px; letter-spacing:.6px;
 }
 
 .quick-contact input,
@@ -181,7 +152,6 @@ a { color:#0076b5; }
 }
 .qc-send:hover{ transform:translateY(-1px); filter:brightness(1.05); }
 
-/* utility for accessible hidden labels */
 .sr-only{
   position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden;
   clip:rect(0 0 0 0); white-space:nowrap; border:0;
@@ -197,12 +167,12 @@ a { color:#0076b5; }
     text-decoration:none;
     border:1px solid rgba(40,230,255,.14);
     background:linear-gradient(180deg,rgba(20,32,60,.55),rgba(13,22,44,.35));
-    transition:transform .16s ease, border-color .16s ease, background .16s ease
+    transition:transform .16s ease, border-color .16s ease, background .16s ease;
 }
 
 .nav-btn:hover {
     transform:translateY(-1px);
-    border-color:rgba(40,230,255,.42)
+    border-color:rgba(40,230,255,.42);
 }
 
 .nav-btn .dot {
@@ -210,8 +180,9 @@ a { color:#0076b5; }
     height:8px;
     border-radius:50%;
     background:var(--cyan);
-    box-shadow:0 0 18px var(--cyan)
+    box-shadow:0 0 18px var(--cyan);
 }
+
 
 /* content panels */
 
@@ -222,33 +193,34 @@ a { color:#0076b5; }
     backdrop-filter:blur(6px);
     box-shadow:0 10px 40px rgba(0,0,0,.4), inset 0 0 60px rgba(40,230,255,.04);
     padding:22px 22px 26px;
-    margin-bottom:22px
+    margin-bottom:22px;
 }
 
 h2 {
-    margin:0 0 12px
+    margin:0 0 12px;
 }
 
 .muted {
-    color:var(--muted)
+    color:var(--muted);
 }
 
-/* hero with animated HUD ring */
+
+/* ABOUT ME */
 
 .hero {
     display:grid;
     grid-template-columns: var(--ring) 1fr;
     gap:28px;
-    align-items:center
+    align-items:center;
 }
 
 @media (max-width:860px) {
     .hero {
         grid-template-columns:1fr;
         justify-items:center;
-        text-align:center
+        text-align:center;
     }
-    }
+}
 
 .hud {
     width:var(--ring);
@@ -261,56 +233,44 @@ h2 {
 
 .hud-text-overlay {
     position: absolute;
-    /* Centers the text perfectly over the avatar */
     inset: 44px; 
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     text-align: center;
-
-    /* Styling the text to look like a console/data stream */
     font-family: monospace;
     font-size: 18px;
     line-height: 1.4;
     font-weight: 600;
-    color: var(--accent); /* Using your secondary accent color */
+    color: var(--accent);
     text-shadow: 0 0 8px var(--accent);
-    
-    /* Default Hidden State */
     opacity: 0;
-    /*transition: opacity 0.3s ease-in-out;
-    pointer-events: none; /* Allows clicks to pass through when hidden */
-    z-index: 50; /* Ensure it is visible above the avatar */
-    pointer-events: none;
     z-index: 50;
-}
-
-.hud.text-active .avatar {
-    opacity: 0; /* Fade out the avatar */
 }
 
 .hud.text-active .hud-text-overlay {
     background-color: rgba(13, 22, 44, 0.4); 
-    border-radius: 50%; /* Match the avatar shape */
+    border-radius: 50%;
     opacity: 1; 
     pointer-events: all;
 }
 
+.hud.text-active .avatar {
+    opacity: 0;
+}
+
 .hero .avatar{
-  width:185px;               /* smaller than the hero if you want */
+  width:185px;
   height:185px;
   border-radius:50%;
   border:2px solid rgba(40,230,255,.3);
   background: url('Images/joanna-avatar2.jpg') center 42% / cover no-repeat;
   transition: box-shadow 0.3s ease, transform 0.3s ease;
-  /* tweak the 42% to move your face up/down; 50% 50% centers */
 }
 
 .hud:hover .avatar {
-    /* Subtle scale up to indicate focus/interaction */
     transform: scale(1.03); 
-    /* The Glimmer: A glowing cyan shadow, perfect for the cyber theme */
     box-shadow: 0 0 16px var(--cyan), 
                 0 0 4px var(--cyan) inset;
 }
@@ -325,48 +285,58 @@ h2 {
 
 .ring {
     inset:-4px;
-    animation:spin 10s linear infinite
 }
 
 .ring2 {
     inset:18px;
     border-style:dashed;
-    animation:spinRev 8s linear infinite
 }
 
 .ring3 {
     inset:44px;
     border-style:dotted;
     opacity:0.85;
-    animation:spin 14s linear infinite
+}
+
+.hud .ring {
+    animation: spin 10s linear infinite;
+}
+
+.hud .ring2 {
+    animation: spinRev 8s linear infinite;
+}
+
+.hud .ring3 {
+    animation: spin 14s linear infinite;
 }
 
 @keyframes spin{to{transform:rotate(360deg)}}
 @keyframes spinRev{to{transform:rotate(-360deg)}}
 
 .hero h2 span {
-    color:var(--cyan)
+    color:var(--cyan);
 }
 
 .hero .meta {
     display:flex;
     flex-wrap:wrap;
     gap:10px;
-    color:var(--muted)
+    color:var(--muted);
 }
 
 .chip {
     border:1px solid rgba(40,230,255,.25);
     padding:6px 10px;
     border-radius:999px;
-    background:linear-gradient(180deg,rgba(20,32,60,.4),rgba(13,22,44,.25))
+    background:linear-gradient(180deg,rgba(20,32,60,.4),rgba(13,22,44,.25));
 }
 
-/* timeline */
+
+/* EDUCATION */
 
 .timeline {
     position:relative;
-    padding-left:24px
+    padding-left:24px;
 }
 
 .timeline::before {
@@ -377,7 +347,7 @@ h2 {
     bottom:4px;
     width:2px;
     background:linear-gradient(var(--cyan), transparent);
-    box-shadow:0 0 12px var(--cyan)
+    box-shadow:0 0 12px var(--cyan);
 }
 
 .t-item {
@@ -386,7 +356,7 @@ h2 {
     padding:12px 12px 12px 14px;
     border:1px solid rgba(40,230,255,.14);
     border-radius:14px;
-    background:linear-gradient(180deg,rgba(20,32,60,.4),rgba(13,22,44,.25))
+    background:linear-gradient(180deg,rgba(20,32,60,.4),rgba(13,22,44,.25));
 }
 
 .t-item::before {
@@ -398,62 +368,93 @@ h2 {
     height:12px;
     border-radius:50%;
     background:var(--cyan);
-    box-shadow:0 0 12px var(--cyan)
+    box-shadow:0 0 12px var(--cyan);
 }
 
 .t-item h3 {
     margin:0 0 6px;
-    font-size:16px
+    font-size:16px;
 }
 
 .t-item p {
     margin:0;
-    color:var(--muted)
+    color:var(--muted);
 }
 
-/* skills - radial gauges */
+
+/* SKILLS */
 
 .skills {
     display:grid;
-    grid-template-columns:repeat(auto-fit, 190px);;
-    gap:12px;
+    grid-template-columns:repeat(auto-fit, 160px);
+    gap:32px;
     justify-content:start;
     margin-bottom: 24px;
+    padding: 4px;
 }
 
 .gauge {
-    display:grid;
-    place-items:center;
-    padding:14px;
-    border:1px solid rgba(40,230,255,.16);
-    border-radius:14px;
-    background:linear-gradient(180deg,rgba(16,27,54,.66),rgba(11,18,36,.46))
+    display: grid;
+    place-items: center;
+    padding: 13px;
+    background: linear-gradient(180deg, rgba(16, 27, 54, .66), rgba(11, 18, 36, .46));
+    border: 1px solid rgba(40, 230, 255, .16); 
+    border-radius: var(--radius);
+    box-shadow: 0 0 25px rgba(40, 230, 255, 0.4), inset 0 0 10px rgba(40, 230, 255, 0.1);
+    transition: all 0.3s ease-in-out; 
 }
 
 .gauge .ring {
-    position:relative;
-    inset:0;border:none;
-    width:110px;
-    height:110px;
-    background:conic-gradient(var(--cyan) var(--p), rgba(40,230,255,.15) 0);
-    border-radius:50%;
-    box-shadow:0 0 30px rgba(40,230,255,.2) inset
+    position: relative;
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    background: var(--panel); 
+    border: 3px solid var(--cyan);
+    box-shadow: 0 0 12px var(--cyan);
+    z-index: 1;
+    margin-bottom: 5px;
 }
 
-.gauge .ring::after {
-    content:"";
-    position:absolute;
-    inset:12px;
-    border-radius:50%;
-    background:radial-gradient(80px 60px at 60% 30%,rgba(115,184,255,.25),transparent 60%), #0d1730;
-    border:1px solid rgba(40,230,255,.2)
+.gauge .percentage {
+    position: absolute;
+    color: var(--ink);
+    font-size: 1.6rem;
+    font-weight: 700;
+    z-index: 2;
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.5);
+    transition: transform 0.3s ease;
+}
+
+.gauge:hover .ring {
+    animation: border-scan 1s ease-in-out infinite alternate; 
+    border: 3px solid var(--cyan);
+    mask-image: none;
+}
+
+.gauge:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 35px var(--cyan), inset 0 0 15px rgba(40, 230, 255, 0.2);
+}
+
+.gauge:hover .percentage {
+    transform: scale(1.1);
 }
 
 .gauge b {
-    margin-top:8px
+    margin-top:4px;
+    font-size:15px;
 }
 
-/* projects */
+.gauge .muted {
+    font-size:14px;
+}
+
+
+/* PORTFOLIO */
 
 .portfolio {
     display:grid;
@@ -463,13 +464,13 @@ h2 {
 
 @media (max-width:1100px) {
     .portfolio {
-        grid-template-columns:repeat(2,minmax(220px,1fr))
+        grid-template-columns:repeat(2,minmax(220px,1fr));
     }
 }
 
 @media (max-width:700px) {
     .portfolio {
-        grid-template-columns:1fr
+        grid-template-columns:1fr;
     }
 }
 
@@ -485,7 +486,7 @@ h2 {
 
 .card:hover {
     transform:translateY(-3px);
-    border-color:rgba(40,230,255,.44)
+    border-color:rgba(40,230,255,.44);
 }
 
 .card .glow {
@@ -495,27 +496,27 @@ h2 {
     filter:blur(18px);
     pointer-events:none;
     opacity:.0;
-    transition:opacity .18s ease
+    transition:opacity .18s ease;
 }
 
 .card:hover .glow {
-    opacity:1
+    opacity:1;
 }
 
 .card h3 {
-    margin:12px 12px 6px
+    margin:12px 12px 6px;
 }
 
 .card p {
     margin:0 12px 14px;
-    color:var(--muted)
+    color:var(--muted);
 }
 
 .tagrow {
     display:flex;
     gap:6px;
     flex-wrap:wrap;
-    margin:0 12px 16px
+    margin:0 12px 16px;
 }
 
 .tag {
@@ -523,77 +524,140 @@ h2 {
     border:1px solid rgba(40,230,255,.25);
     padding:4px 8px;
     border-radius:999px;
-    color:var(--muted)
+    color:var(--muted);
 }
 
-/* contact */
 
-/* 1. STYLING CONTACT INFO TEXT */
+/* CONTACT */
+
 .contact-info {
-    display: flex; /* Use flex to organize content vertically */
+    display: flex;
     flex-direction: column;
-    gap: 15px; /* Adds space between paragraphs and link groups */
+    gap: 15px;
     padding: 10px 0;
 }
 
-/* Ensure margins on the paragraphs are reset for controlled spacing */
 .contact-info p {
     margin: 0;
     line-height: 1.6;
 }
 
-/* 2. STYLING FOR KEY CONTACT CHIPS */
-/* This targets the <strong> tags for Email/GitHub/LinkedIn to make them stand out */
-.contact-info p strong {
-    color: var(--cyan); /* Makes the labels bright and visible */
-    display: inline-block;
-    min-width: 80px; /* Aligns the link text if labels vary in length */
-}
-
-/* 3. STYLE THE CHIP LINKS */
-/* This ensures the individual link chips stand out clearly */
 .contact-info .links a.chip {
-    /* Inherit the nice chip styles from your portfolio section */
     font-size: 14px;
     padding: 8px 12px;
     margin-right: 8px; 
-    text-decoration: none; /* Remove underline */
-    
-    /* Enhance hover for better feedback */
+    text-decoration: none;
     transition: background 0.2s ease;
 }
 
 .contact-info .links a.chip:hover {
-    filter: brightness(1.2); /* Brighter glow on hover */
+    filter: brightness(1.2);
     box-shadow: 0 0 10px rgba(40, 230, 255, 0.3);
 }
 
 .contact-info p:nth-child(2) {
-    /* Target the second paragraph if it's the one before the links */
+
     margin-bottom: 15px;
 }
 
 .contact-info .links {
     margin-top: 15px; 
-    /* This creates space above the chips, separating them from the text above */
+
 }
 
-/* 4. Improve Map Label */
 .map-container .map-label {
-    /* Make the title slightly larger and bolder */
     font-size: 1.2rem;
     font-weight: 800;
-    margin-bottom: 5px;
+    margin-bottom: 22px;
 }
 
-/* Contact Section Layout */
+.map-container .links {
+    margin-top: 20px; 
+    margin-bottom: 30px; 
+}
+
 .contact-grid {
     display: grid;
     grid-template-columns: 1fr 2fr;  
-    gap: 30px; /* Vertical gap for mobile/single column view */
+    gap: 30px;
     padding-top: 15px;
     align-items: start;
 }
+
+#contact h2 {
+    margin-bottom: 24px;
+}
+
+/* Form container */
+
+.form-container {
+    padding: 15px; 
+    background: rgba(13, 22, 44, 0.4);
+    border-radius: var(--radius);
+    border: 1px solid rgba(40, 230, 255, 0.1);
+}
+
+.form-container label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: var(--cyan);
+}
+
+.form-container input[type="text"],
+.form-container input[type="email"],
+.form-container input[type="tel"],
+.form-container input[type="date"],
+.form-container select,
+.form-container textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid rgba(40, 230, 255, 0.25);
+    background: rgba(15, 25, 46, 0.75);
+    color: var(--ink);
+    font-size: 1rem;
+    outline: none;
+}
+
+.form-container input[type="date"]::-webkit-calendar-picker-indicator {
+    filter: invert(1);
+    cursor: pointer;
+    opacity: 1;
+    display: block;
+}
+
+.form-container input[type="date"] {
+    color: var(--ink);
+}
+
+.form-container input:focus,
+.form-container select:focus,
+.form-container textarea:focus {
+    border-color: var(--cyan);
+    box-shadow: 0 0 0 2px rgba(40, 230, 255, 0.25);
+}
+
+#submit {
+    margin-top: 30px;
+    padding: 12px 20px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    width: 100%;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    color: #001520;
+    background: linear-gradient(180deg, rgba(40, 230, 255, .85), #18b8cf);
+    transition: transform .15s ease;
+}
+#submit:hover {
+    transform: translateY(-2px);
+}
+
+
+
 
 @media (min-width: 768px) {
     .contact-grid {
@@ -603,50 +667,39 @@ h2 {
     }
 }
 
-#contact h2 {
-    /* Use a larger margin-bottom to separate the title from the text content */
-    margin-bottom: 24px;
-}
-
-/* Hide bulky elements on small screens */
-@media (max-width: 980px) {
-    .hide-on-mobile {
-        display: none !important;
-    }
-}
 
 @media (max-width: 980px){
-    /* Fixes the main content flow */
+
     .main-container{
         grid-template-columns:1fr;
-        gap: 20px; /* Reduced gap for mobile density */
-        padding-top: 10px;
+        gap: 20px;
+        padding-top: 100px;
     }
-    
-    /* FIX THE STICKY NAV RAIL */
+
     .nav-menu {
-        position: static; /* Makes it scroll with the content (no stickiness) */
-        top: 0; 
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
         max-height: none; 
         overflow: visible; 
         width: 100%;
-        padding: 10px; /* Smaller padding */
+        padding: 10px;
+        z-index: 1000;
         
-        /* Remove transparent glass/shadow effects that cause overlap ghosting */
         border: none; 
-        background: var(--bg); /* Solid background to prevent content overlap issues */
+        background: var(--bg);
         backdrop-filter: none;
         box-shadow: none;
         
-        /* Make navigation links display horizontally (optional, but compact) */
         flex-direction: row; 
         justify-content: space-around;
         align-items: center;
-        flex-wrap: wrap; /* Allow navigation items to wrap if screen is very small */
+        flex-wrap: wrap;
     }
 
     .nav-menu nav {
-        display: flex; /* Change nav layout to flow horizontally */
+        display: flex;
         gap: 5px; 
         padding: 0;
         margin-bottom: 0;
@@ -655,13 +708,52 @@ h2 {
     }
     
     .nav-menu .nav-btn {
-        padding: 8px 10px;
-        font-size: 14px;
-        flex-grow: 1; /* Allow links to distribute space evenly */
+        padding: 5px 7px;
+        font-size: 12px;
+        flex-grow: 1;
         text-align: center;
     }
     
     .nav-menu .dot {
-        display: none; /* Hide dots for a cleaner, more compact look */
+        display: none;
+    }
+
+    .hero .meta {
+        justify-content: center;
+        text-align: center;
+    }
+    
+    .hero > div:last-child {
+        text-align: center;
+    }
+
+    .skills {
+        justify-content: center;
+    }
+
+    #skills h2 {
+        text-align: center;
+    }
+    
+    .tagrow {
+        justify-content: center;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .contact-info .links {
+        text-align: center;
+    }
+    .contact-info .links p {
+        justify-content: center;
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .hide-on-mobile {
+        display: none !important;
     }
 }
