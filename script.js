@@ -1,4 +1,4 @@
-// reveal on scroll
+// reveal elements on scroll
 const io = new IntersectionObserver((entries)=>{
   entries.forEach(e=>{ if(e.isIntersecting) e.target.classList.add('show'); });
 },{ threshold:.2 });
@@ -15,9 +15,7 @@ document.querySelectorAll('.card').forEach(card=>{
   });
 });
 
-// optional: smooth scroll for in-page nav (uncomment if desired)
-// document.documentElement.style.scrollBehavior = 'smooth';
-
+// Quick Contact Form Submission
 const qc = document.getElementById('quickContact');
 if (qc) {
   qc.addEventListener('submit', (e) => {
@@ -33,9 +31,9 @@ if (qc) {
   });
 }
 
-// Functionality Requirement: Overall Form Validation
+// Contact Form Validation and Submission
 function validateForm() {
-    // 1. Ensure all fields are completed (using HTML 'required' for simplicity here)
+
     const form = document.getElementById('contact-me');
     let isValid = form.checkValidity(); // Checks HTML5 'required' fields
 
@@ -53,7 +51,7 @@ function validateForm() {
     return false; // Prevent actual form submission/page reload
 }
 
-// Functionality Requirement: Validate Emails Match
+// Validate Emails Match
 function checkEmails(showAlert = true) {
     const email = document.getElementById('c-email').value;
     const confirmEmail = document.getElementById('c-confirm-email').value;
@@ -63,11 +61,11 @@ function checkEmails(showAlert = true) {
         document.getElementById('c-confirm-email').style.border = '2px solid red';
         return false;
     }
-    document.getElementById('c-confirm-email').style.border = ''; // Reset border
+    document.getElementById('c-confirm-email').style.border = '';
     return true;
 }
 
-// Functionality Requirement: Validate Date is in the Future
+// Validate Date is in the Future
 function checkDate(showAlert = true) {
     const projectDate = document.getElementById('c-date').value;
     const selectedDate = new Date(projectDate);
@@ -83,11 +81,11 @@ function checkDate(showAlert = true) {
     return true;
 }
 
-// Functionality Requirement: Display Pop-up Summary
+// Display Pop-up Summary
 function displaySubmissionSummary(form) {
     const formData = new FormData(form);
     let summary = "--- Form Submission Summary ---\n\n";
-    summary += "To: Joanna's Aston Email Address (250372209@aston.ac.uk)\n\n"; // ⬅️ REPLACE WITH YOUR ACTUAL ASTON EMAIL
+    summary += "To: Joanna's Aston Email Address (250372209@aston.ac.uk)\n\n";
     
     // Iterate over form data to build the summary
     for (const [key, value] of formData.entries()) {
@@ -98,12 +96,12 @@ function displaySubmissionSummary(form) {
     alert(summary); 
 }
 
-// 3. HUD TEXT REVEAL WITH TYPING EFFECT
+// HUD TEXT REVEAL WITH TYPING EFFECT
 const hud = document.querySelector('.hud');
 const typingContainer = document.getElementById('typing-text-container');
-const displayDuration = 4500; // 4.5 seconds for display + typing time
-const motto = "INITIATING CREATIVE PROTOCOL.\nEXECUTING WITH PRECISION."; // ⬅️ YOUR MOTTO HERE! Use \n for a line break.
-const typingSpeed = 50; // Milliseconds per character (50ms is fast, adjust as needed)
+const displayDuration = 4500;
+const motto = "INITIATING CREATIVE PROTOCOL.\nEXECUTING WITH PRECISION.";
+const typingSpeed = 50;
 
 let typeInterval; // Variable to hold the typing interval reference
 
@@ -111,12 +109,10 @@ function typeWriterEffect(text) {
     let charIndex = 0;
     typingContainer.textContent = ''; // Clear previous content
     
-    // Use a <span class="cursor">_</span> or similar if you want a blinking cursor effect!
 
     typeInterval = setInterval(() => {
         if (charIndex < text.length) {
             let char = text.charAt(charIndex);
-            // Handle line breaks by replacing \n with <br>
             if (char === '\n') {
                 typingContainer.innerHTML += '<br>';
             } else {
@@ -124,7 +120,7 @@ function typeWriterEffect(text) {
             }
             charIndex++;
         } else {
-            clearInterval(typeInterval); // Stop the typing loop
+            clearInterval(typeInterval);
         }
     }, typingSpeed);
 }
@@ -134,14 +130,14 @@ if (hud) {
     hud.addEventListener('click', () => {
         // Only run if not already active or mid-typing
         if (!hud.classList.contains('text-active')) {
-            // 1. Activate the HUD state (fades out avatar)
+            // Activate the HUD state (fades out avatar)
             hud.classList.add('text-active');
             typingContainer.style.opacity = '1'; // Make the text container visible
             
-            // 2. Start the typing animation
+            // Start the typing animation
             typeWriterEffect(motto);
             
-            // 3. Set a timer to deactivate and hide the text
+            // Set a timer to deactivate and hide the text
             setTimeout(() => {
                 hud.classList.remove('text-active');
                 typingContainer.style.opacity = '0'; // Hide the text container immediately
